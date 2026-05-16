@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<title>Payment Failed</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#f3f4f6;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.card{
+    background:white;
+    width:90%;
+    max-width:420px;
+    padding:35px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 8px 25px rgba(0,0,0,0.12);
+}
+
+.icon{
+    font-size:70px;
+}
+
+h1{
+    color:#dc2626;
+}
+
+.message{
+    margin-top:18px;
+    color:#555;
+    line-height:1.7;
+}
+
+.retry-btn{
+    display:inline-block;
+    margin-top:25px;
+    background:#dc2626;
+    color:white;
+    text-decoration:none;
+    padding:14px 24px;
+    border-radius:12px;
+    font-weight:bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="icon">
+❌
+</div>
+
+<h1>Payment Failed</h1>
+
+<div class="message">
+Your payment could not be completed.
+Please try again.
+</div>
+
+<a href="index.html"
+class="retry-btn">
+Retry Payment
+</a>
+
+</div>
+
+</body>
+</html>
